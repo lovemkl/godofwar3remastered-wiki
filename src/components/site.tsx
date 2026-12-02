@@ -32,7 +32,7 @@ export async function SiteHeader({ locale }: { locale: string }) {
       </nav>
       <div className="flex items-center gap-2">
         <LanguageSwitcher locale={locale} />
-        {/* GAMES_NAV_ADDED */}<Link href="/games/index.html" className="rounded-lg px-3 py-2 text-sm font-medium text-muted-foreground transition hover:bg-muted hover:text-foreground">Games</Link><ThemeToggle label={t("toggleTheme")} />
+        {/* GAMES_NAV_ADDED */}<Link href="/games/" className="rounded-lg px-3 py-2 text-sm font-medium text-muted-foreground transition hover:bg-muted hover:text-foreground">Games</Link><ThemeToggle label={t("toggleTheme")} />
         <Sheet>
           <SheetTrigger asChild className="md:hidden"><Button variant="outline" size="icon" aria-label={t("menu")}><Menu className="h-4 w-4" /></Button></SheetTrigger>
           <SheetContent className="border-border bg-background text-foreground">
@@ -73,7 +73,7 @@ export function TrailerCard({ videoId }: { videoId: string }) {
   return (
     <div className="group relative cursor-pointer overflow-hidden rounded-2xl border border-border shadow-lg transition-all duration-200">
       <div className="relative aspect-video w-full">
-        <img src="/images/hero-trailer-thumbnail.jpg" alt="God of War 3 Remastered PC port setup guide" className="size-full object-cover transition-all duration-200 group-hover:brightness-80" />
+        <img src="/images/hero-trailer-thumbnail.jpg" alt="God of War 3 Remastered PC port setup guide" className="size-full object-cover transition-all duration-200 group-hover:brightness-80" width={480} height={360} />
       </div>
       <div className="absolute inset-0 flex items-center justify-center">
         <div className="flex size-20 items-center justify-center rounded-full bg-primary/10 backdrop-blur-md transition-transform duration-200 group-hover:scale-105 sm:size-24">

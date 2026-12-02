@@ -17,12 +17,12 @@
   },
   "home": {
     "meta": {
-      "title": "God of War 3 Remastered PC: The Unofficial Port Wiki",
-      "description": "Independent reference for SpartanPort, the unofficial God of War III Remastered PC project. Sources, version checks and untested performance claims clearly separated."
+      "title": "God of War 3 Remastered Wiki: PC Port Install & Settings",
+      "description": "The God of War 3 Remastered PC wiki: the four-step install chain, mods and cheats, settings by GPU tier, and what the fan-made port actually runs at."
     },
     "hero": {
       "eyebrow": "Fan-Made Wiki",
-      "title": "God of War 3 Remastered PC",
+      "title": "God of War 3 Remastered PC Wiki",
       "description": "SpartanPort is an unofficial God of War III Remastered PC project. Start with the maintainer repository, versioned release and installation checks. This wiki has not independently tested the binaries, performance or full campaign.",
       "primaryCta": "Read the Complete Guide",
       "secondaryCta": "Watch the Setup Video",

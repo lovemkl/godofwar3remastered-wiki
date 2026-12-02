@@ -29,11 +29,14 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const image = `${siteUrl}/images/hero.webp`;
   return {
     metadataBase: new URL(siteUrl),
+    icons: { icon: "/favicon.ico", apple: "/apple-touch-icon.png" },
+    manifest: "/site.webmanifest",
+    ...(locale !== "en" ? { robots: { index: false, follow: true } } : {}),
     title: { default: "God of War 3 Remastered PC Wiki", template: "%s" },
     description: "Fan wiki for the unofficial God of War 3 Remastered PC port — install guides, 4K/240FPS performance settings, FSR, mods and cheats, and how it compares to RPCS3 emulation.",
     openGraph: { type: "website", locale, url: siteUrl, siteName: "God of War 3 Remastered PC Wiki", images: [{ url: image }] },
     twitter: { card: "summary_large_image", images: [image] },
-    alternates: { canonical: siteUrl, languages: { en: siteUrl, es: siteUrl + "/es", pt: siteUrl + "/pt", de: siteUrl + "/de", "x-default": siteUrl } },
+    alternates: { canonical: siteUrl, languages: { en: siteUrl, "x-default": siteUrl } },
   };
 }
 
